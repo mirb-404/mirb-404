@@ -9,5 +9,6 @@ Building **AI-powered, fully offline applications** and **agentic workflows**. P
 
 > **Building offline AI desktop apps** using Electron/Tauriv2 <br>
 > **Designing Agentic systems** for the Agentic Era of coding
+> Experimenting with certain image generation and AI upscaling techniques
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=Bloodwingv2&label=Profile+Views&color=blue&style=flat)
